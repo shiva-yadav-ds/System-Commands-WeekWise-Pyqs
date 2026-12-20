@@ -1,0 +1,46 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{fontspec}
+\usepackage{amsmath,amssymb}
+\usepackage{newunicodechar}
+\newfontfamily\symfont{FreeSerif}
+\newunicodechar{₹}{{\symfont ₹}}
+\newunicodechar{∩}{\ensuremath{\cap}}
+\newunicodechar{∪}{\ensuremath{\cup}}
+\newunicodechar{ˋ}{{\symfont ˋ}}
+\usepackage{graphicx}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\graphicspath{{../../assets/questions/}{img/}}
+\hypersetup{pdfauthor={Shiva(25f1000035)}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\setlength{\emergencystretch}{6em}\tolerance=1000
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot[R]{\textcolor{gray!60}{\small Shiva(25f1000035)}}
+\renewcommand{\headrulewidth}{0pt}
+\fancypagestyle{plain}{\fancyhf{}\fancyfoot[R]{\textcolor{gray!60}{\small Shiva(25f1000035)}}\renewcommand{\headrulewidth}{0pt}}
+\newcommand{\examheading}[1]{{\sffamily\bfseries\Large #1}\par\vspace{2pt}}
+\newcommand{\qhead}[2]{\par\vspace{2pt}\noindent\textbf{#1.} {\small [#2]}\par\nopagebreak}
+\newcommand{\srcans}[1]{{\par\nopagebreak\hfill [Source ans: #1]}\par\vspace{4pt}}
+\newcommand{\blockimg}[2]{\par\noindent\hspace*{3pt}\includegraphics[width=#1,height=0.88\textheight,keepaspectratio]{#2}\par}
+\newcommand{\centredimg}[2]{\par{\centering\includegraphics[width=#1,height=0.88\textheight,keepaspectratio]{#2}\par}}
+\newcommand{\optimg}[2]{\includegraphics[width=#1]{#2}}
+\newcommand{\inlineimg}[2]{\raisebox{-0.22\height}{\includegraphics[width=#1]{#2}}}
+\makeatletter\newenvironment{options}{\@endparpenalty=10000\relax\begin{enumerate}[label=(\Alph*),leftmargin=*,align=left,itemsep=4pt,topsep=4pt,parsep=0pt]}{\end{enumerate}}\makeatother
+% keep a question on one page when it fits
+\makeatletter
+\newcommand{\hardneed}[1]{\par\penalty-100\begingroup\dimen@=#1\relax\dimen@ii\pagegoal\advance\dimen@ii-\pagetotal\ifdim\dimen@>\dimen@ii\ifdim\dimen@ii>\z@\vfil\fi\penalty-\@M\fi\endgroup}
+\makeatother
+\newenvironment{qblock}{\par\setbox0\vbox\bgroup}{\par\egroup\ifdim\dimexpr\ht0+\dp0\relax<0.97\textheight\hardneed{\dimexpr\ht0+\dp0\relax}\box0\else\hardneed{0.5\textheight}\unvbox0\fi\par}
+\newcommand{\notebox}[1]{\par{\small\itshape #1}\par}
+\begin{document}
+\begin{center}
+\fbox{\fbox{\parbox{0.86\textwidth}{\centering\vspace{4pt}{\sffamily\bfseries\huge @TITLE@}\vspace{4pt}}}}
+\end{center}
+\vspace{6pt}
+\input{w@W@.@BODY@.tex}
+\end{document}

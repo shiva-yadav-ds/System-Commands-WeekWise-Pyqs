@@ -1,0 +1,136 @@
+{
+  "site_url": "https://shiva-yadav-ds.github.io/System-Commands-WeekWise-Pyqs/",
+  "pdf_version": "ac9f3b3d7746",
+  "weeks": [
+    {
+      "id": 1,
+      "label": "Week-1",
+      "topic": "GNU/Linux, the command line and I/O redirection",
+      "topics": [
+        "Command line basics: ls, cd, pwd, cp, mv, mkdir, rmdir",
+        "Hardware and OS information commands",
+        "Installed packages",
+        "Input/output redirection: >, >>, 2>, 2>&1"
+      ],
+      "guide": [
+        "Read every command, script and output in the question before choosing an answer.",
+        "Trace scripts line by line and note the exit status of each command.",
+        "Attempt each question before checking its supplied answer key."
+      ]
+    },
+    {
+      "id": 2,
+      "label": "Week-2",
+      "topic": "Packages, file types, permissions and environment variables",
+      "topics": [
+        "apt and repositories",
+        "File types and ls -l output",
+        "Permissions in symbolic and numeric mode",
+        "Environment variables: $HOME, $USER, $PATH"
+      ],
+      "guide": [
+        "Read every command, script and output in the question before choosing an answer.",
+        "Trace scripts line by line and note the exit status of each command.",
+        "Attempt each question before checking its supplied answer key."
+      ]
+    },
+    {
+      "id": 3,
+      "label": "Week-3",
+      "topic": "Shell variables, links, processes and remote access",
+      "topics": [
+        "Shell variables, quoting and command substitution",
+        "Prompt strings (PS1)",
+        "Hard links, soft links and inodes",
+        "Brace expansion, globbing and slicing output (head, tail, cut, sort)",
+        "Processes and jobs: ps, kill, background jobs",
+        "ssh and keys"
+      ],
+      "guide": [
+        "Read every command, script and output in the question before choosing an answer.",
+        "Trace scripts line by line and note the exit status of each command.",
+        "Attempt each question before checking its supplied answer key."
+      ]
+    },
+    {
+      "id": 4,
+      "label": "Week-4",
+      "topic": "Pipes, regular expressions, find and editors",
+      "topics": [
+        "Redirection and pipes in practice",
+        "Regular expressions (BRE and ERE) with grep and egrep",
+        "find with patterns and -exec, xargs",
+        "Command line editors: vi, emacs, nano"
+      ],
+      "guide": [
+        "Read every command, script and output in the question before choosing an answer.",
+        "Trace scripts line by line and note the exit status of each command.",
+        "Attempt each question before checking its supplied answer key."
+      ]
+    },
+    {
+      "id": 5,
+      "label": "Week-5",
+      "topic": "Shell scripting",
+      "topics": [
+        "Script arguments: $#, $@, $*",
+        "Conditions, exit status, && and ||",
+        "Loops, case, functions and arrays",
+        "Arithmetic in scripts",
+        "Recurring tasks with cron"
+      ],
+      "guide": [
+        "Read every command, script and output in the question before choosing an answer.",
+        "Trace scripts line by line and note the exit status of each command.",
+        "Attempt each question before checking its supplied answer key."
+      ]
+    },
+    {
+      "id": 6,
+      "label": "Week-6",
+      "topic": "Text processing with awk and sed",
+      "topics": [
+        "awk patterns, fields, NR and FNR",
+        "awk arrays and statistics on data files",
+        "sed substitution, addresses and hold space",
+        "Regex groups and back-references in sed"
+      ],
+      "guide": [
+        "Read every command, script and output in the question before choosing an answer.",
+        "Trace scripts line by line and note the exit status of each command.",
+        "Attempt each question before checking its supplied answer key."
+      ]
+    },
+    {
+      "id": 7,
+      "label": "Week-7",
+      "topic": "Packaging, networking and log analysis",
+      "topics": [
+        "tar, gzip, zip and other packaging tools",
+        "IP addresses, ports and services",
+        "DNS and network diagnostics: ping, netstat, nslookup",
+        "Scripts for log analysis"
+      ],
+      "guide": [
+        "Read every command, script and output in the question before choosing an answer.",
+        "Trace scripts line by line and note the exit status of each command.",
+        "Attempt each question before checking its supplied answer key."
+      ]
+    },
+    {
+      "id": 8,
+      "label": "Week-8",
+      "topic": "RAID and version control with Git",
+      "topics": [
+        "RAID levels",
+        "Git branches, commits and merges",
+        "Working with remote repositories"
+      ],
+      "guide": [
+        "Read every command, script and output in the question before choosing an answer.",
+        "Trace scripts line by line and note the exit status of each command.",
+        "Attempt each question before checking its supplied answer key."
+      ]
+    }
+  ]
+}
