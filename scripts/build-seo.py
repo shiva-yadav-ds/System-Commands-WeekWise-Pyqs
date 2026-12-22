@@ -20,7 +20,7 @@ if url.scheme != 'https' or not url.netloc or url.query or url.fragment:
     parser.error('--site-url must be an absolute HTTPS URL without a query or fragment')
 WEEKS = CONFIG['weeks']
 esc = html.escape
-HUB = {'@type': 'Organization', 'name': 'IITM Scholar Hub', 'url': 'https://iitm-scholar-hub.vercel.app/'}
+HUB = {'@type': 'Organization', 'name': 'IITM Scholar Hub', 'url': 'https://iitm-scholar-hub.pages.dev/'}
 SUBJECT_LINKS = ['https://shiva-yadav-ds.github.io/WeekWise-BusinessAnalytics-Questions/', 'https://shiva-yadav-ds.github.io/MAD-2-WeekWise-Pyq/', 'https://shiva-yadav-ds.github.io/MLT_weekwise_questions/', 'https://shiva-yadav-ds.github.io/intro-dl-and-genai-WeekWise-Pyq/', 'https://shiva-yadav-ds.github.io/Mad-1-WeekWise-Pyqs/', 'https://shiva-yadav-ds.github.io/Java-WeekWise-Pyqs/', 'https://shiva-yadav-ds.github.io/MLP-WeekWise-Pyqs/', 'https://shiva-yadav-ds.github.io/BDM-WeekWise-Pyqs/', 'https://23f3004032.github.io/MLF/', 'https://drive.google.com/drive/folders/16rXtil7VPZmqKIHI9Njrr5WKjwjy8Cyd']
 PDF = 'output/pdf/SC_week_{i}_QP.pdf?v=' + CONFIG['pdf_version']
 FONTS = 'https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@700;800&amp;display=swap'
@@ -138,7 +138,7 @@ for w in WEEKS:
 <body>
   <a class="skip-link" href="#week-content">Skip to week questions</a>
   <header class="top-header">
-    <div class="brand-section"><a class="brand-badge" href="https://iitm-scholar-hub.vercel.app/" target="_blank" rel="noopener" title="Part of IITM Scholar Hub">IITM Scholar Hub</a><div class="brand-title">SC <span>Question Portal</span></div></div>
+    <div class="brand-section"><a class="brand-badge" href="https://iitm-scholar-hub.pages.dev/" target="_blank" rel="noopener" title="Part of IITM Scholar Hub">IITM Scholar Hub</a><div class="brand-title">SC <span>Question Portal</span></div></div>
     <a class="btn-minimal" href="index.html">All Weeks</a>
   </header>
   <main id="week-content" class="week-page">
