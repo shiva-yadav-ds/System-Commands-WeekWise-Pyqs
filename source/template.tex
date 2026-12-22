@@ -1,6 +1,7 @@
 \documentclass[11pt,a4paper]{article}
 \usepackage[margin=1in]{geometry}
 \usepackage{fontspec}
+\setmainfont{lmroman10-regular.otf}[BoldFont=lmroman10-bold.otf,ItalicFont=lmroman10-italic.otf,BoldItalicFont=lmroman10-bolditalic.otf,Ligatures=TeXReset]% straight quotes in code
 \usepackage{amsmath,amssymb}
 \usepackage{newunicodechar}
 \newfontfamily\symfont{FreeSerif}
@@ -8,12 +9,14 @@
 \newunicodechar{∩}{\ensuremath{\cap}}
 \newunicodechar{∪}{\ensuremath{\cup}}
 \newunicodechar{ˋ}{{\symfont ˋ}}
+\newunicodechar{↔}{{\symfont ↔}}
+\newunicodechar{●}{{\symfont ●}}
 \usepackage{graphicx}
 \usepackage{enumitem}
 \usepackage{fancyhdr}
 \usepackage{xcolor}
 \usepackage{hyperref}
-\graphicspath{{../../assets/questions/}{img/}}
+\graphicspath{{imgj/}{img/}{../../rebuild/img/}}
 \hypersetup{pdfauthor={Shiva(25f1000035)}}
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{6pt}
@@ -36,7 +39,7 @@
 \newcommand{\hardneed}[1]{\par\penalty-100\begingroup\dimen@=#1\relax\dimen@ii\pagegoal\advance\dimen@ii-\pagetotal\ifdim\dimen@>\dimen@ii\ifdim\dimen@ii>\z@\vfil\fi\penalty-\@M\fi\endgroup}
 \makeatother
 \newenvironment{qblock}{\par\setbox0\vbox\bgroup}{\par\egroup\ifdim\dimexpr\ht0+\dp0\relax<0.97\textheight\hardneed{\dimexpr\ht0+\dp0\relax}\box0\else\hardneed{0.5\textheight}\unvbox0\fi\par}
-\newcommand{\notebox}[1]{\par{\small\itshape #1}\par}
+\newcommand{\srcansnote}[2]{{\par\nopagebreak\hfill [Source ans: #1]}\par\nobreak{\small\itshape\interlinepenalty=10000 Source note: #2\par}\vspace{4pt}}
 \begin{document}
 \begin{center}
 \fbox{\fbox{\parbox{0.86\textwidth}{\centering\vspace{4pt}{\sffamily\bfseries\huge @TITLE@}\vspace{4pt}}}}

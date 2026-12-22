@@ -3,16 +3,16 @@
 \qhead{1}{Q5; One correct option}
 \noindent A user executes the following commands on a local Linux workstation:
 
-\centredimg{195.0pt}{n_2026Sep_q1_004-055.png}
-\noindent The \inlineimg{33.0pt}{n_2026Sep_q1_004-056.png} command receives replies from \inlineimg{88.5pt}{n_2026Sep_q1_004-057.png}.
+\centredimg{195.0pt}{n_2026Sep_q1_004-055.jpg}
+\noindent The \inlineimg{33.0pt}{n_2026Sep_q1_004-056.jpg} command receives replies from \inlineimg{88.5pt}{n_2026Sep_q1_004-057.jpg}.
 
 \noindent Which of the following statements is correct?
 
 \begin{options}
-  \item{} Successful ping replies guarantee that SSH login will succeed, and \inlineimg{60.8pt}{n_2026Sep_q1_004-059.png} displays the remote server's hostname.
-  \item{} \inlineimg{33.0pt}{n_2026Sep_q1_005-062.png} checks for ICMP echo responses, \inlineimg{60.8pt}{n_2026Sep_q1_005-063.png} displays the hostname of the local workstation, and \inlineimg{25.5pt}{n_2026Sep_q1_005-064.png} attempts a secure remote login.
-  \item{} \inlineimg{33.0pt}{n_2026Sep_q1_005-066.png} transfers files, \inlineimg{60.8pt}{n_2026Sep_q1_005-067.png} tests internet connectivity, and \inlineimg{25.5pt}{n_2026Sep_q1_005-068.png} changes the local workstation's hostname.
-  \item{} \inlineimg{33.0pt}{n_2026Sep_q1_005-070.png} establishes an SSH session, \inlineimg{60.8pt}{n_2026Sep_q1_005-071.png} displays the remote server's IP address, and \inlineimg{25.5pt}{n_2026Sep_q1_005-072.png} displays the routing table.
+  \item{} Successful ping replies guarantee that SSH login will succeed, and \inlineimg{60.8pt}{n_2026Sep_q1_004-059.jpg} displays the remote server's hostname.
+  \item{} \inlineimg{33.0pt}{n_2026Sep_q1_005-062.png} checks for ICMP echo responses, \inlineimg{60.8pt}{n_2026Sep_q1_005-063.png} displays the hostname of the local workstation, and \inlineimg{25.5pt}{n_2026Sep_q1_005-064.jpg} attempts a secure remote login.
+  \item{} \inlineimg{33.0pt}{n_2026Sep_q1_005-062.png} transfers files, \inlineimg{60.8pt}{n_2026Sep_q1_005-063.png} tests internet connectivity, and \inlineimg{25.5pt}{n_2026Sep_q1_005-068.png} changes the local workstation's hostname.
+  \item{} \inlineimg{33.0pt}{n_2026Sep_q1_005-062.png} establishes an SSH session, \inlineimg{60.8pt}{n_2026Sep_q1_005-063.png} displays the remote server's IP address, and \inlineimg{25.5pt}{n_2026Sep_q1_005-068.png} displays the routing table.
 \end{options}
 \srcans{B}
 \end{qblock}
@@ -23,10 +23,10 @@
 \noindent Which of the following correctly specifies the bit lengths and valid numerical ranges of IPv4 addresses and TCP/UDP port numbers, respectively?
 
 \begin{options}
-  \item{} 32 bits (0 to 232 $-$ 1) and 16 bits (0 to 216 $-$ 1)
-  \item{} 32 bits (1 to 232 $-$ 1) and 16 bits (1 to 216 $-$ 1)
-  \item{} 16 bits (0 to 216 $-$ 1) and 32 bits (0 to 232 $-$ 1)
-  \item{} 16 bits (1 to 216 $-$ 1) and 32 bits (1 to 232 $-$ 1)
+  \item{} 32 bits (0 to 2 32 $-$ 1) and 16 bits (0 to 2 16 $-$ 1)
+  \item{} 32 bits (1 to 2 32 $-$ 1) and 16 bits (1 to 2 16 $-$ 1)
+  \item{} 16 bits (0 to 2 16 $-$ 1) and 32 bits (0 to 2 32 $-$ 1)
+  \item{} 16 bits (1 to 2 16 $-$ 1) and 32 bits (1 to 2 32 $-$ 1)
 \end{options}
 \srcans{A}
 \end{qblock}
@@ -34,7 +34,7 @@
 \examheading{2026 July19 Quiz-1}
 \begin{qblock}
 \qhead{3}{Q12; One correct option}
-\centredimg{174.0pt}{n_2026May_q1_009-147.png}
+\centredimg{174.0pt}{n_2026May_q1_009-147.jpg}
 \noindent The above command is used to
 
 \begin{options}
@@ -46,13 +46,50 @@
 \srcans{A}
 \end{qblock}
 \newpage
-\examheading{2026 May10 ET}
+\examheading{2026 May10 ET (AN)}
 \begin{qblock}
-\qhead{4}{Q7; One correct option}
+\qhead{4}{Q14; One correct option}
+\noindent A developer creates the following Makefile in an empty project directory:
+
+\centredimg{133.5pt}{n_2026Jan_an_008-067.png}
+\noindent They now run the command for the first time:
+
+\noindent \inlineimg{59.2pt}{n_2026Jan_an_008-068.png}
+
+\noindent How many \textbf{shell commands} will be executed by make?
+
+\begin{options}
+  \item{} 1
+  \item{} 2
+  \item{} 3
+  \item{} 0
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{5}{Q17; One or more correct options}
+\noindent A system administrator is troubleshooting DNS resolution delay on a Linux server. To quickly check the resolved IP address of a domain without unnecessary verbose output, the admin runs the following command
+
+\noindent \hfil\penalty0\hfilneg \inlineimg{158.2pt}{n_2026Jan_an_009-088.png}
+
+\noindent Which of the following statements are TRUE about the command?
+
+\begin{options}
+  \item{} Shows only IPs
+  \item{} Shows full DNS trace
+  \item{} Suppresses headers
+  \item{} Faster output
+\end{options}
+\srcans{A, C, D}
+\end{qblock}
+\newpage
+\examheading{2026 May10 ET (FN)}
+\begin{qblock}
+\qhead{6}{Q7; One correct option}
 \noindent A system administrator writes the following shell script to test whether a remote host is reachable before initiating a backup process
 
 \centredimg{243.8pt}{n_2026Jan_fn_004-038.png}
-\noindent The command sends \textbf{1 ICMP packet} to the host \textbf{192.0.2.1} All output is redirected to \textbf{/dev/null} The script then prints the \textbf{exit status} of the previous command using \textbf{\$?}
+\noindent The command sends \textbf{1 ICMP packet} to the host \textbf{192.0.2.1}\newline All output is redirected to \textbf{/dev/null}\newline The script then prints the \textbf{exit status} of the previous command using \textbf{\$?}
 
 \noindent If the host is \textbf{unreachable}, what will be the output of the script?
 
@@ -67,7 +104,7 @@
 \newpage
 \examheading{2026 Mar15 Quiz-1}
 \begin{qblock}
-\qhead{5}{Q12; One correct option}
+\qhead{7}{Q12; One correct option}
 \centredimg{337.5pt}{n_2026Jan_q1_010-129.png}
 
 \begin{options}
@@ -79,9 +116,23 @@
 \srcans{C}
 \end{qblock}
 \newpage
-\examheading{2025 Dec21 ET}
+\examheading{2025 Dec21 ET (AN)}
 \begin{qblock}
-\qhead{6}{Q2; One or more correct options}
+\qhead{8}{Q11; One or more correct options}
+\blockimg{445.0pt}{n_2025Sep_an_012-126.png}
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{391.5pt}{n_2025Sep_an_012-130.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{358.5pt}{n_2025Sep_an_012-134.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{408.8pt}{n_2025Sep_an_012-137.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{386.2pt}{n_2025Sep_an_012-139.png}
+\end{options}
+\srcans{A, B}
+\end{qblock}
+\newpage
+\examheading{2025 Dec21 ET (FN)}
+\begin{qblock}
+\qhead{9}{Q2; One or more correct options}
 \blockimg{445.0pt}{n_2025Sep_fn_002-006.png}
 
 \begin{options}
@@ -93,7 +144,7 @@
 \srcans{A, B}
 \end{qblock}
 \begin{qblock}
-\qhead{7}{Q11; One or more correct options}
+\qhead{10}{Q11; One or more correct options}
 \blockimg{445.0pt}{n_2025Sep_fn_011-119.png}
 
 \begin{options}
@@ -105,7 +156,7 @@
 \srcans{B, D}
 \end{qblock}
 \begin{qblock}
-\qhead{8}{Q21; One correct option}
+\qhead{11}{Q21; One correct option}
 \blockimg{445.0pt}{n_2025Sep_fn_022-261.png}
 
 \begin{options}
@@ -119,67 +170,105 @@
 \newpage
 \examheading{2025 Oct26 Quiz-1}
 \begin{qblock}
-\qhead{9}{Q133; One correct option}
+\qhead{12}{Q133; One correct option}
 \noindent Which command will give information on open network ports on the machine?
 
 \begin{options}
-  \item{} \inlineimg{57.8pt}{n_2025Sep_q1_003-035.png}
-  \item{} \inlineimg{42.0pt}{n_2025Sep_q1_004-037.png}
-  \item{} \inlineimg{71.2pt}{n_2025Sep_q1_004-039.png}
-  \item{} \inlineimg{61.5pt}{n_2025Sep_q1_004-041.png}
+  \item{} \inlineimg{57.8pt}{n_2025Sep_q1_003-035.jpg}
+  \item{} \inlineimg{42.0pt}{n_2025Sep_q1_004-037.jpg}
+  \item{} \inlineimg{71.2pt}{n_2025Sep_q1_004-039.jpg}
+  \item{} \inlineimg{61.5pt}{n_2025Sep_q1_004-041.jpg}
 \end{options}
 \srcans{A}
 \end{qblock}
 \begin{qblock}
-\qhead{10}{Q141; One or more correct options}
+\qhead{13}{Q141; One or more correct options}
 \noindent Which command is used to \textbf{display the IP address and network interfaces} of your Ubuntu system?
 
 \begin{options}
-  \item{} \inlineimg{36.0pt}{n_2025Sep_q1_009-110.png}
-  \item{} \inlineimg{61.5pt}{n_2025Sep_q1_009-113.png}
-  \item{} \inlineimg{57.8pt}{n_2025Sep_q1_009-115.png}
-  \item{} \inlineimg{48.8pt}{n_2025Sep_q1_009-117.png}
-  \item{} \inlineimg{54.8pt}{n_2025Sep_q1_009-120.png}
+  \item{} \inlineimg{36.0pt}{n_2025Sep_q1_009-110.jpg}
+  \item{} \inlineimg{61.5pt}{n_2025Sep_q1_009-113.jpg}
+  \item{} \inlineimg{57.8pt}{n_2025Sep_q1_009-115.jpg}
+  \item{} \inlineimg{48.8pt}{n_2025Sep_q1_009-117.jpg}
+  \item{} \inlineimg{54.8pt}{n_2025Sep_q1_009-120.jpg}
 \end{options}
 \srcans{B, E}
 \end{qblock}
 \newpage
-\examheading{2025 Aug31 ET}
+\examheading{2025 Aug31 ET (AN)}
 \begin{qblock}
-\qhead{11}{Q341; One correct option}
-\blockimg{445.0pt}{n_2025May_fn_003-035.png}
+\qhead{14}{Q377; One correct option}
+\blockimg{445.0pt}{n_2025May_an_002-017.jpg}
 
 \begin{options}
-  \item{} \mbox{}\par\nopagebreak\optimg{246.8pt}{n_2025May_fn_003-038.png}
-  \item{} \mbox{}\par\nopagebreak\optimg{191.2pt}{n_2025May_fn_003-040.png}
-  \item{} \mbox{}\par\nopagebreak\optimg{223.5pt}{n_2025May_fn_004-042.png}
-  \item{} \mbox{}\par\nopagebreak\optimg{201.0pt}{n_2025May_fn_004-044.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{159.0pt}{n_2025May_an_003-019.jpg}
+  \item{} \mbox{}\par\nopagebreak\optimg{220.5pt}{n_2025May_an_003-021.jpg}
+  \item{} \mbox{}\par\nopagebreak\optimg{174.8pt}{n_2025May_an_003-024.jpg}
+  \item{} \mbox{}\par\nopagebreak\optimg{211.5pt}{n_2025May_an_003-026.jpg}
+\end{options}
+\srcans{C}
+\end{qblock}
+\begin{qblock}
+\qhead{15}{Q382; One correct option}
+\blockimg{445.0pt}{n_2025May_an_005-064.jpg}
+
+\begin{options}
+  \item{} Only link target runs
+  \item{} Both compile and link run
+  \item{} Nothing runs since main.o exists
+  \item{} Only compile runs
+\end{options}
+\srcans{B}
+\end{qblock}
+\begin{qblock}
+\qhead{16}{Q391; Numerical answer}
+\centredimg{372.8pt}{n_2025May_an_013-138.jpg}
+
+\srcans{1}
+\end{qblock}
+\begin{qblock}
+\qhead{17}{Q395; Numerical answer}
+\centredimg{248.2pt}{n_2025May_an_015-142.jpg}
+
+\srcans{25}
+\end{qblock}
+\newpage
+\examheading{2025 Aug31 ET (FN)}
+\begin{qblock}
+\qhead{18}{Q341; One correct option}
+\blockimg{445.0pt}{n_2025May_fn_003-035.jpg}
+
+\begin{options}
+  \item{} \mbox{}\par\nopagebreak\optimg{246.8pt}{n_2025May_fn_003-038.jpg}
+  \item{} \mbox{}\par\nopagebreak\optimg{191.2pt}{n_2025May_fn_003-040.jpg}
+  \item{} \mbox{}\par\nopagebreak\optimg{223.5pt}{n_2025May_fn_004-042.jpg}
+  \item{} \mbox{}\par\nopagebreak\optimg{201.0pt}{n_2025May_fn_004-044.jpg}
 \end{options}
 \srcans{A}
 \end{qblock}
 \begin{qblock}
-\qhead{12}{Q345; One correct option}
-\centredimg{343.5pt}{n_2025May_fn_006-075.png}
+\qhead{19}{Q345; One correct option}
+\centredimg{343.5pt}{n_2025May_fn_006-075.jpg}
 
 \begin{options}
-  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2025May_fn_006-078.png}
-  \item{} \hfil\penalty0\hfilneg \inlineimg{330.8pt}{n_2025May_fn_006-080.png}
-  \item{} \hfil\penalty0\hfilneg \inlineimg{336.8pt}{n_2025May_fn_006-082.png}
-  \item{} \hfil\penalty0\hfilneg \inlineimg{276.8pt}{n_2025May_fn_006-084.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2025May_fn_006-078.jpg}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{330.8pt}{n_2025May_fn_006-080.jpg}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{336.8pt}{n_2025May_fn_006-082.jpg}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{276.8pt}{n_2025May_fn_006-084.jpg}
 \end{options}
 \srcans{A}
 \end{qblock}
 \begin{qblock}
-\qhead{13}{Q357; Numerical answer}
-\blockimg{445.0pt}{n_2025May_fn_012-198.png}
+\qhead{20}{Q357; Numerical answer}
+\blockimg{445.0pt}{n_2025May_fn_012-198.jpg}
 
 \srcans{32}
 \end{qblock}
 \newpage
 \examheading{2025 July13 Quiz-1}
 \begin{qblock}
-\qhead{14}{Q229; One correct option}
-\blockimg{445.0pt}{n_2025May_q1_003-028.png}
+\qhead{21}{Q229; One correct option}
+\blockimg{445.0pt}{n_2025May_q1_003-028.jpg}
 
 \begin{options}
   \item{} 1-A, 2-B, 3-C, 4-D
@@ -190,34 +279,34 @@
 \srcans{B}
 \end{qblock}
 \begin{qblock}
-\qhead{15}{Q230; One correct option}
-\blockimg{445.0pt}{n_2025May_q1_004-034.png}
+\qhead{22}{Q230; One correct option}
+\blockimg{445.0pt}{n_2025May_q1_004-034.jpg}
 
 \begin{options}
-  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2025May_q1_004-036.png}
-  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2025May_q1_004-039.png}
-  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2025May_q1_004-041.png}
-  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2025May_q1_004-043.png}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2025May_q1_004-036.jpg}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2025May_q1_004-039.jpg}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2025May_q1_004-041.jpg}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2025May_q1_004-043.jpg}
 \end{options}
 \srcans{B}
 \end{qblock}
 \newpage
-\examheading{2025 Apr13 ET}
+\examheading{2025 Apr13 ET (FN)}
 \begin{qblock}
-\qhead{16}{Q32; One correct option}
+\qhead{23}{Q32; One correct option}
 \noindent Select a command to find all established suspicious TCP connections on port 80 using netstat
 
 \begin{options}
-  \item{} \hfil\penalty0\hfilneg \inlineimg{159.8pt}{n_2025Jan_fn_006-064.png}
-  \item{} \hfil\penalty0\hfilneg \inlineimg{258.0pt}{n_2025Jan_fn_006-067.png}
-  \item{} \inlineimg{137.2pt}{n_2025Jan_fn_007-069.png}
-  \item{} \inlineimg{144.8pt}{n_2025Jan_fn_007-071.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{159.8pt}{n_2025Jan_fn_006-064.jpg}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{258.0pt}{n_2025Jan_fn_006-067.jpg}
+  \item{} \inlineimg{137.2pt}{n_2025Jan_fn_007-069.jpg}
+  \item{} \inlineimg{144.8pt}{n_2025Jan_fn_007-071.jpg}
 \end{options}
 \srcans{B}
 \end{qblock}
 \begin{qblock}
-\qhead{17}{Q37; One correct option}
-\centredimg{355.5pt}{n_2025Jan_fn_008-103.png}
+\qhead{24}{Q37; One correct option}
+\centredimg{355.5pt}{n_2025Jan_fn_008-103.jpg}
 
 \begin{options}
   \item{} Compresses the /remove directory into a tarball, excluding the /sample subdirectory, and names it backup.tar.gz.
@@ -228,11 +317,19 @@
 \srcans{A}
 \end{qblock}
 \newpage
-\examheading{2023 Sept03 ET}
+\examheading{2023 Sept03 ET (AN)}
 \begin{qblock}
-\qhead{18}{Q232; Numerical answer}
-\blockimg{445.0pt}{n_2023May_fn_017-115.png}
-\blockimg{445.0pt}{n_2023May_fn_017-116.png}
+\qhead{25}{Q244; Numerical answer}
+\blockimg{445.0pt}{n_2023May_an_019-125.jpg}
+
+\srcans{1}
+\end{qblock}
+\newpage
+\examheading{2023 Sept03 ET (FN)}
+\begin{qblock}
+\qhead{26}{Q232; Short answer}
+\blockimg{445.0pt}{n_2023May_fn_017-115.jpg}
+\blockimg{445.0pt}{n_2023May_fn_017-116.jpg}
 \noindent \textbf{Answers Case Sensitive :} No
 
 \srcans{.tar}
@@ -240,30 +337,30 @@
 \newpage
 \examheading{2023 July16 Quiz-1}
 \begin{qblock}
-\qhead{19}{Q247; One or more correct options}
-\centredimg{297.0pt}{n_2023May_q1_019-117.png}
-\blockimg{445.0pt}{n_2023May_q1_020-118.png}
-\blockimg{445.0pt}{n_2023May_q1_021-119.png}
-\blockimg{445.0pt}{n_2023May_q1_022-120.png}
-\blockimg{430.3pt}{n_2023May_q1_023-121.png}
+\qhead{27}{Q247; One or more correct options}
+\centredimg{297.0pt}{n_2023May_q1_019-117.jpg}
+\blockimg{445.0pt}{n_2023May_q1_020-118.jpg}
+\blockimg{445.0pt}{n_2023May_q1_021-119.jpg}
+\blockimg{445.0pt}{n_2023May_q1_022-120.jpg}
+\blockimg{430.3pt}{n_2023May_q1_023-121.jpg}
 \noindent For the script run.sh, identity the true statement(s) from the following options.
 
 \begin{options}
-  \item{} \hfil\penalty0\hfilneg \inlineimg{302.2pt}{n_2023May_q1_023-124.png}
-  \item{} \hfil\penalty0\hfilneg \inlineimg{339.8pt}{n_2023May_q1_023-126.png}
-  \item{} \hfil\penalty0\hfilneg \inlineimg{216.0pt}{n_2023May_q1_024-129.png}
-  \item{} \hfil\penalty0\hfilneg \inlineimg{250.5pt}{n_2023May_q1_024-131.png}
-  \item{} \mbox{}\par\nopagebreak\optimg{376.5pt}{n_2023May_q1_024-134.png}
-  \item{} \hfil\penalty0\hfilneg \inlineimg{403.5pt}{n_2023May_q1_024-137.png}
-  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2023May_q1_024-139.png}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{302.2pt}{n_2023May_q1_023-124.jpg}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{339.8pt}{n_2023May_q1_023-126.jpg}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{216.0pt}{n_2023May_q1_024-129.jpg}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{250.5pt}{n_2023May_q1_024-131.jpg}
+  \item{} \mbox{}\par\nopagebreak\optimg{376.5pt}{n_2023May_q1_024-134.jpg}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{403.5pt}{n_2023May_q1_024-137.jpg}
+  \item{} \mbox{}\par\nopagebreak\optimg{420.0pt}{n_2023May_q1_024-139.jpg}
 \end{options}
 \srcans{A, C, E, F}
 \end{qblock}
 \newpage
 \examheading{2023 Jan-Term Quiz-2}
 \begin{qblock}
-\qhead{20}{Q238; One correct option}
-\blockimg{445.0pt}{n_2023Jan_q2_008-064.png}
+\qhead{28}{Q238; One correct option}
+\blockimg{445.0pt}{n_2023Jan_q2_008-064.jpg}
 
 \begin{options}
   \item{} The IP address of the client that made most requests of all time
@@ -274,23 +371,52 @@
 \srcans{C}
 \end{qblock}
 \newpage
-\examheading{2022 Aug07 ET}
+\examheading{2022 Aug07 ET (AN)}
 \begin{qblock}
-\qhead{21}{Q348; One or more correct options}
+\qhead{29}{Q453; One correct option}
+\blockimg{445.0pt}{n_2022May_an_011-096.jpg}
+
+\begin{options}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{207.0pt}{n_2022May_an_011-098.jpg}
+  \item{} \inlineimg{110.2pt}{n_2022May_an_011-100.jpg}
+  \item{} \hfil\penalty0\hfilneg \inlineimg{213.0pt}{n_2022May_an_011-102.jpg}
+  \item{} \inlineimg{135.8pt}{n_2022May_an_011-105.jpg}
+\end{options}
+\srcans{D}
+\end{qblock}
+\newpage
+\examheading{2022 Aug07 ET (FN)}
+\begin{qblock}
+\qhead{30}{Q348; One or more correct options}
 \noindent Which of the following bash commands can be used to get the IP address of the machine? Assume that your machine is part of a Local area network.
 
 \begin{options}
-  \item{} \inlineimg{78.8pt}{n_2022May_fn_006-049.png}
-  \item{} \inlineimg{42.8pt}{n_2022May_fn_006-052.png}
-  \item{} \inlineimg{51.8pt}{n_2022May_fn_006-054.png}
-  \item{} \inlineimg{78.0pt}{n_2022May_fn_006-056.png}
+  \item{} \inlineimg{78.8pt}{n_2022May_fn_006-049.jpg}
+  \item{} \inlineimg{42.8pt}{n_2022May_fn_006-052.jpg}
+  \item{} \inlineimg{51.8pt}{n_2022May_fn_006-054.jpg}
+  \item{} \inlineimg{78.0pt}{n_2022May_fn_006-056.jpg}
 \end{options}
-\srcans{A, B}
+\srcansnote{A, B}{(D) {\normalfont\ttfamily hostname -I} shows the IP address as well.}
 \end{qblock}
 \newpage
-\examheading{2022 Apr03 ET}
+\examheading{2022 Apr03 ET (AN)}
 \begin{qblock}
-\qhead{22}{Q374; One correct option}
+\qhead{31}{Q426; One correct option}
+\blockimg{445.0pt}{n_2022Jan_an_023-196.jpg}
+\noindent Using the above help text of the command, select the command that lists only the listening UDP ports.
+
+\begin{options}
+  \item{} netstat -tp
+  \item{} netstat -tulpn
+  \item{} netstat -tl
+  \item{} netstat -ul
+\end{options}
+\srcans{D}
+\end{qblock}
+\newpage
+\examheading{2022 Apr03 ET (FN)}
+\begin{qblock}
+\qhead{32}{Q374; One correct option}
 \noindent You have been allotted a Linux machine running the latest Ubuntu, that sits inside the IIT Madras campus network. This machine is enabled for you to access it remotely from your local machine at home through a Linux terminal. You did \textbf{ssh} from your home machine onto the machine at the campus at 2:00 PM. Currently, you are in front of your machine at the campus, it is 3:00 PM and you do not remember if you closed the ssh session you opened from your home machine an hour back. Which command will you run on the machine at the campus to check if you closed the ssh session that you opened from your home machine?
 
 \noindent Assume that you remember the Ip addresses of both your machines and also that your ssh session timeout is set for 3 hours.
@@ -305,8 +431,8 @@
 \srcans{B}
 \end{qblock}
 \begin{qblock}
-\qhead{23}{Q376; One correct option}
-\blockimg{445.0pt}{n_2022Jan_fn_023-196.png}
+\qhead{33}{Q376; One correct option}
+\blockimg{445.0pt}{n_2022Jan_fn_023-196.jpg}
 \noindent Using the above help text of the command, select the command that lists only the listening TCP ports.
 
 \begin{options}

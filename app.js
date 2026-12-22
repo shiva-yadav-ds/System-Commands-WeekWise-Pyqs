@@ -4,16 +4,16 @@
  */
 
 const WEEKS_DATA = [
-  { id: 1, name: "Week-1", pdf: "output/pdf/SC_week_1_QP.pdf", size: "5 MB" },
-  { id: 2, name: "Week-2", pdf: "output/pdf/SC_week_2_QP.pdf", size: "4 MB" },
-  { id: 3, name: "Week-3", pdf: "output/pdf/SC_week_3_QP.pdf", size: "18 MB" },
-  { id: 4, name: "Week-4", pdf: "output/pdf/SC_week_4_QP.pdf", size: "25 MB" },
-  { id: 5, name: "Week-5", pdf: "output/pdf/SC_week_5_QP.pdf", size: "19 MB" },
-  { id: 6, name: "Week-6", pdf: "output/pdf/SC_week_6_QP.pdf", size: "15 MB" },
-  { id: 7, name: "Week-7", pdf: "output/pdf/SC_week_7_QP.pdf", size: "4 MB" },
-  { id: 8, name: "Week-8", pdf: "output/pdf/SC_week_8_QP.pdf", size: "887 KB" }
+  { id: 1, name: "Week-1", pdf: "output/pdf/SC_week_1_QP.pdf", size: "3 MB" },
+  { id: 2, name: "Week-2", pdf: "output/pdf/SC_week_2_QP.pdf", size: "2 MB" },
+  { id: 3, name: "Week-3", pdf: "output/pdf/SC_week_3_QP.pdf", size: "9 MB" },
+  { id: 4, name: "Week-4", pdf: "output/pdf/SC_week_4_QP.pdf", size: "13 MB" },
+  { id: 5, name: "Week-5", pdf: "output/pdf/SC_week_5_QP.pdf", size: "11 MB" },
+  { id: 6, name: "Week-6", pdf: "output/pdf/SC_week_6_QP.pdf", size: "9 MB" },
+  { id: 7, name: "Week-7", pdf: "output/pdf/SC_week_7_QP.pdf", size: "2 MB" },
+  { id: 8, name: "Week-8", pdf: "output/pdf/SC_week_8_QP.pdf", size: "591 KB" }
 ];
-const PDF_VERSION = "ac9f3b3d7746";
+const PDF_VERSION = "2628c6ffaaae";
 const pdfUrl = week => `${week.pdf}?v=${PDF_VERSION}`;
 
 // App State
@@ -47,6 +47,11 @@ const pdfMemory = new Map(); // PDF url -> object URL of the downloaded file
 let pdfSlowTimer = null;
 let pdfAbort = null;
 
+// Scratch-to-reveal reader (scratch.html): answers stay covered until scratched.
+// Set to false to go back to the browser's own PDF viewer.
+const USE_SCRATCH_READER = true;
+document.body.classList.toggle("reader-on", USE_SCRATCH_READER); // the reader has its own bar
+
 const pdfStatus = document.createElement("div");
 pdfStatus.className = "pdf-status";
 pdfStatus.hidden = true;
@@ -66,7 +71,7 @@ function renderPdfStatus(week, mode) {
   }[mode];
   pdfStatus.className = `pdf-status pdf-status--${mode}`;
   pdfStatus.innerHTML = `
-    <p class="pdf-status-title">${mode === "external" ? `${week.name} PDF` : `Loading ${week.name}`}${size}</p>
+    <p class="pdf-status-title">${mode === "external" ? `Week-${week.id} PDF` : `Loading Week-${week.id}`}${size}</p>
     ${mode === "external" ? "" : `
       <div class="pdf-progress" aria-hidden="true"><span class="pdf-progress-bar"></span></div>
       <p class="pdf-progress-text">Starting download…</p>`}
@@ -111,6 +116,16 @@ async function loadPdf(week) {
   clearTimeout(pdfSlowTimer);
   pdfAbort?.abort();
   const url = resolvePdf(week);
+
+  if (USE_SCRATCH_READER) {
+    const readerUrl = `scratch.html?week=${week.id}&v=${PDF_VERSION}`;
+    hidePdfStatus();
+    pdfFrame.hidden = false;
+    if (pdfFrame.dataset.src === readerUrl) return; // this week is already open
+    pdfFrame.dataset.src = readerUrl;
+    pdfFrame.src = readerUrl;
+    return;
+  }
 
   if (!canShowPdfInline) {
     pdfFrame.removeAttribute("src");
@@ -185,10 +200,8 @@ const currentWeekTitle = document.getElementById("currentWeekTitle");
 const btnCollapseDrawer = document.getElementById("btnCollapseDrawer");
 const btnHeaderHome = document.getElementById("btnHeaderHome");
 const btnPdfHome = document.getElementById("btnPdfHome");
-const btnToggleDrawer = document.getElementById("btnToggleDrawer");
 
 const btnDownloadPdf = document.getElementById("btnDownloadPdf");
-const btnNewTabPdf = document.getElementById("btnNewTabPdf");
 const btnFullscreenPdf = document.getElementById("btnFullscreenPdf");
 const subjectLinks = document.getElementById("subjectLinks");
 const subjectScrollPrev = document.getElementById("subjectScrollPrev");
@@ -239,7 +252,7 @@ function renderDrawerWeeksList() {
     btn.className = `week-nav-btn ${week.id === currentWeekId ? "active" : ""}`;
     btn.setAttribute("data-nav-week-id", week.id);
     btn.innerHTML = `
-      <span>${week.name}</span>
+      <span>Week-${week.id}</span>
       <span class="week-nav-arrow">→</span>
     `;
     btn.addEventListener("click", () => {
@@ -285,7 +298,7 @@ function renderCollapsedRail() {
     const btn = document.createElement("button");
     btn.className = `rail-btn ${week.id === currentWeekId ? "active" : ""}`;
     btn.setAttribute("data-rail-week-id", week.id);
-    btn.title = week.name;
+    btn.title = `Week-${week.id}`;
     btn.textContent = `W${week.id}`;
     btn.addEventListener("click", () => selectWeek(week.id));
     collapsedRailItems.appendChild(btn);
@@ -317,8 +330,8 @@ function selectWeek(weekId) {
 
   // Update PDF viewer
   loadPdf(week);
-  currentWeekTitle.textContent = week.name;
-  pdfFrame.title = `IITM SC ${week.name} questions and answer key`;
+  currentWeekTitle.textContent = `Week-${week.id}`;
+  pdfFrame.title = `IITM SC Week ${week.id} questions and answer key`;
 
   // Update active state in Drawer buttons
   document.querySelectorAll("[data-nav-week-id]").forEach(btn => {
@@ -401,10 +414,6 @@ function attachEventListeners() {
     btnPdfHome.addEventListener("click", returnToCenter);
   }
 
-  if (btnToggleDrawer) {
-    btnToggleDrawer.addEventListener("click", () => toggleDrawer());
-  }
-
   // PDF Action Controls
   if (btnDownloadPdf) {
     btnDownloadPdf.addEventListener("click", () => {
@@ -416,14 +425,6 @@ function attachEventListeners() {
       document.body.appendChild(a);
       a.click();
       document.body.removeChild(a);
-    });
-  }
-
-  if (btnNewTabPdf) {
-    btnNewTabPdf.addEventListener("click", () => {
-      const week = WEEKS_DATA.find(w => w.id === currentWeekId);
-      if (!week) return;
-      window.open(pdfUrl(week), "_blank");
     });
   }
 
