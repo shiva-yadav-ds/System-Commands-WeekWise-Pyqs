@@ -40,6 +40,9 @@ def schema_script(graph, extra=None):
 def head(title, description, path, graph, kind='website', extra=None):
     canonical = BASE + path
     image = BASE + 'assets/sc-social.png'
+    home = kind == 'website'                     # the reader opens on the homepage: it needs PDF.js and the newest styles
+    cdn = '  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>\n' if home else ''
+    style = 'scholar-light-5' if home else 'scholar-light-4'
     return f'''  <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>{esc(title)}</title>
@@ -65,11 +68,11 @@ def head(title, description, path, graph, kind='website', extra=None):
   <meta name="twitter:description" content="{esc(description, quote=True)}">
   <meta name="twitter:image" content="{esc(image, quote=True)}">
   <meta name="twitter:image:alt" content="IITM SC Week Wise Questions — System Commands, Weeks 1–8">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
+{cdn}  <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="{FONTS}" media="print" onload="this.media='all'">
   <noscript><link rel="stylesheet" href="{FONTS}"></noscript>
-  <link rel="stylesheet" href="styles.css?v=scholar-light-4">
+  <link rel="stylesheet" href="styles.css?v={style}">
   {schema_script(graph, extra)}'''
 
 
