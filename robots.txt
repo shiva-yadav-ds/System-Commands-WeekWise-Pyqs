@@ -3,4 +3,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://shiva-yadav-ds.github.io/System-Commands-WeekWise-Pyqs/sitemap.xml
+Sitemap: https://iitm-scholar-hub.pages.dev/notes/weekwise-SC/sitemap.xml
